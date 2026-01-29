@@ -3,7 +3,18 @@ on:
   pull_request:
     types:
       - opened
+    branches:
+      - main #main
+      - 'dev-*' # dev-new dev-this-is-new
+      - 'feat/**' # feat/xyz feat/abc/123
   workflow_dispatch:
+  push:
+    branches:
+      - main #main
+      - 'dev-*' # dev-new dev-this-is-new
+      - 'feat/**' # feat/xyz feat/abc/123
+    paths-ignore:
+      - '.github/workflows/*'
 jobs:
   deploy:
     runs-on: ubuntu-latest
