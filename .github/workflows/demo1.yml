@@ -4,13 +4,13 @@ on:
     types:
       - opened
     branches:
-      - main #main
+      - master #main
       - 'dev-*' # dev-new dev-this-is-new
       - 'feat/**' # feat/xyz feat/abc/123
   workflow_dispatch:
   push:
     branches:
-      - main #main
+      - master #main
       - 'dev-*' # dev-new dev-this-is-new
       - 'feat/**' # feat/xyz feat/abc/123
     paths-ignore:
